@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(npm install:*)",
+      "Bash(ls -la \"c:\\\\Users\\\\benja\\\\Documents\\\\triptales\\\\components\\\\wizard\"\" 2>/dev/null || echo \"Directory may not exist yet \")",
+      "Bash(npm run build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd TripTales photo storybook app with day-by-day wizard\n\n- Complete Next.js 15 app with Supabase auth and storage\n- Photo upload with EXIF extraction and auto-organization by day\n- New day-by-day wizard flow: Upload → Dashboard → Day Flow → Complete\n- Day workflow: Preview → Select Photos → Day Summary → Photo Details\n- Features: skip day, move photos between days, draft preview\n- AI story generation with vision-based narratives\n- Book reader UI with multiple page layouts\n- Story strength indicators and progress tracking\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
